@@ -1,0 +1,3011 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28/"
+     xml:base="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28/"
+     xmlns:cao="http://champ-project.org/images/ontology/cao.owl#"
+     xmlns:efo="http://www.ebi.ac.uk/efo/efo.owl#"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:sio="http://semanticscience.org/ontology/sio.owl#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:MESH="http://purl.bioontology.org/ontology/MESH/"
+     xmlns:bcio="http://humanbehaviourchange.org/ontology/bcio.owl#"
+     xmlns:gsso="http://purl.obolibrary.org/obo/gsso.owl#"
+     xmlns:mesh="https://w3id.org/biopragmatics/resources/mesh/mesh.ofn#"
+     xmlns:ncit="http://purl.obolibrary.org/obo/ncit.owl#"
+     xmlns:obib="http://purl.obolibrary.org/obo/obib.owl#"
+     xmlns:ochv="http://sbmi.uth.tmc.edu/ontology/ochv#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:vocab="https://w3id.org/biolink/vocab/"
+     xmlns:snomed="http://snomed.info/sct/9000000000002070081231#"
+     xmlns:biolink="https://w3id.org/biolink/vocab/.owl.ttl#"
+     xmlns:Documents="https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Documents/"
+     xmlns:uniprotrdfs="http://purl.uniprot.org/core/"
+     xmlns:schemaorg_http="http://schema.org/"
+     xmlns:schemaorg_https="https://schema.org/"
+     xmlns:untitled-ontology-28="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://schema.org/issuedBy -->
+
+    <owl:ObjectProperty rdf:about="http://schema.org/issuedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#issues"/>
+        <rdfs:domain rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:range rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:comment>Indicates which organization issued a document</rdfs:comment>
+        <rdfs:label>issued by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://schema.org/location -->
+
+    <owl:ObjectProperty rdf:about="http://schema.org/location">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isLocationOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:range rdf:resource="http://schema.org/MedicalOrganization"/>
+        <rdfs:comment>Indicates the physical location of an entity</rdfs:comment>
+        <rdfs:label>location</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://schema.org/usesDevice -->
+
+    <owl:ObjectProperty rdf:about="http://schema.org/usesDevice">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isUsedIn"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure"/>
+        <rdfs:range rdf:resource="http://schema.org/MedicalDevice"/>
+        <rdfs:comment>Indicates which medical device is used in a procedure</rdfs:comment>
+        <rdfs:label>uses device</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#admits -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#admits">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#admittedTo"/>
+        <rdfs:domain rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Indicates the room or ward a patient was admitted to</rdfs:comment>
+        <rdfs:label>admits</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#admittedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#admittedTo">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:comment>Indicates the room or ward a patient was admitted to</rdfs:comment>
+        <rdfs:label>admitted to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#appointmentFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#appointmentFor">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasAppointment"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Indicates that a patient has a scheduled medical appointment</rdfs:comment>
+        <rdfs:label>appointment for</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#assignedRoom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#assignedRoom">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#assignedTo"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Patient"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://schema.org/Room"/>
+        <rdfs:comment>Indicates which room is assigned to a patient or appointment</rdfs:comment>
+        <rdfs:label>assigned room</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#assignedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#assignedTo">
+        <rdfs:domain rdf:resource="http://schema.org/Room"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Patient"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment>Indicates which staff member is assigned to a task or room</rdfs:comment>
+        <rdfs:label>assigned to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#attendsAppointment -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#attendsAppointment">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasAttendee"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:comment>Links a patient to a medical appointment they attend</rdfs:comment>
+        <rdfs:label>attends appointment</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#belongsToHospital -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#belongsToHospital">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasDepartment"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Department"/>
+        <rdfs:range rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:comment>Indicates that a department belongs to a specific hospital</rdfs:comment>
+        <rdfs:label>belongs to hospital</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#checkedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#checkedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#checks"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TestReport"/>
+        <rdfs:range rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:comment>Indicates who performed a check or examination</rdfs:comment>
+        <rdfs:label>checked by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#checks -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#checks">
+        <rdfs:domain rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TestReport"/>
+        <rdfs:comment>Indicates a reference from one document to another</rdfs:comment>
+        <rdfs:label>checks</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#collaboratesWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#collaboratesWith">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:range rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:comment>Indicates that two healthcare professionals work together</rdfs:comment>
+        <rdfs:label>collaborates with</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#conductedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#conductedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#conducts"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:range rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:comment>Indicates which doctor performed a procedure</rdfs:comment>
+        <rdfs:label>conducted by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#conducts -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#conducts">
+        <rdfs:domain rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:comment>Indicates which procedure is performed by a doctor</rdfs:comment>
+        <rdfs:label>conducts</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#dischargedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#dischargedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#discharges"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:comment>Indicates which doctor authorized a patient&apos;s discharge</rdfs:comment>
+        <rdfs:label>discharged by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#dischargedFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#dischargedFrom">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#dischargesFrom"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:comment>Indicates the location a patient was discharged from</rdfs:comment>
+        <rdfs:label>discharged from</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#discharges -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#discharges">
+        <rdfs:domain rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Indicates the location a patient was discharged from</rdfs:comment>
+        <rdfs:label>discharges</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#dischargesFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#dischargesFrom">
+        <rdfs:domain rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Indicates the location a patient was discharged from</rdfs:comment>
+        <rdfs:label>discharges form</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#employs -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#employs">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#worksIn"/>
+        <rdfs:domain rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000398"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment>Indicates the department or hospital where a person works</rdfs:comment>
+        <rdfs:label>employs</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#generateInvoice -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#generateInvoice">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#generatedBy"/>
+        <rdfs:domain rdf:resource="http://snomed.info/id/30263006"/>
+        <rdfs:range rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:comment>Indicates that an invoice was created for a patient</rdfs:comment>
+        <rdfs:label>generated invoice</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#generatedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#generatedBy">
+        <rdfs:domain rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:range rdf:resource="http://snomed.info/id/30263006"/>
+        <rdfs:comment>Indicates that an invoice was created for a patient</rdfs:comment>
+        <rdfs:label>generated by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#generatedFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#generatedFor">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasTestReport"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TestReport"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Indicates who an invoice or document was created for</rdfs:comment>
+        <rdfs:label>generated for</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasAppointment -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasAppointment">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:comment>Indicates that a patient has a scheduled medical appointment</rdfs:comment>
+        <rdfs:label>has appointment</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasAttendee -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasAttendee">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Links a patient to a medical appointment they attend</rdfs:comment>
+        <rdfs:label>has attendee</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasCondition -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasCondition">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isConditionOf"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://schema.org/MedicalCondition"/>
+        <rdfs:comment>Links a patient to a medical condition they have</rdfs:comment>
+        <rdfs:label>has condition</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasDepartment -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasDepartment">
+        <rdfs:domain rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Department"/>
+        <rdfs:comment>Indicates that a department belongs to a specific hospital</rdfs:comment>
+        <rdfs:label>has department</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasDiagnosis -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasDiagnosis">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isDiagnosisOf"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>Links a patient to a diagnosis they received</rdfs:comment>
+        <rdfs:label>has diagnosis</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasDoctor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasDoctor">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isDoctorFor"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:comment>Links a patient to their treating doctor</rdfs:comment>
+        <rdfs:label>has doctor</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasInsurance -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasInsurance">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isInsuranceOf"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/NCIT_C154422"/>
+        <rdfs:comment>Links a patient to their insurance policy</rdfs:comment>
+        <rdfs:label>has insurance</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasInvoice -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasInvoice">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#invoiceFor"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure"/>
+        <rdfs:range rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:comment>Indicates which patient an invoice belongs to</rdfs:comment>
+        <rdfs:label>has invoice</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasMedicalRecord -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasMedicalRecord">
+        <owl:inverseOf rdf:resource="https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Documents/refersTo"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000702"/>
+        <rdfs:comment>Links a patient to their medical record</rdfs:comment>
+        <rdfs:label>has medical record</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasPrescription -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasPrescription">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isPrescribedBy"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="https://w3id.org/biolink/vocab/DrugAvailabilityEnum#prescription"/>
+        <rdfs:comment>Links a patient to their prescription</rdfs:comment>
+        <rdfs:label>has prescription</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasRoom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasRoom">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isPartOf"/>
+        <rdfs:domain rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:range rdf:resource="http://schema.org/Place"/>
+        <rdfs:comment>Links a hospital, department, or facility to the rooms or wards it contains</rdfs:comment>
+        <rdfs:label>has room</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasSchedule -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasSchedule">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#scheduledFor"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Room"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000398"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://schema.org/Schedule"/>
+        <rdfs:comment>Links a person (doctor, nurse) or a place (room, operation theatre) to their work schedule or availability schedule</rdfs:comment>
+        <rdfs:label>has schedule</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasTestReport -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasTestReport">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TestReport"/>
+        <rdfs:comment>Links a patient to their test results</rdfs:comment>
+        <rdfs:label>has test report</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#invoiceFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#invoiceFor">
+        <rdfs:domain rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure"/>
+        <rdfs:comment>Indicates which patient an invoice belongs to</rdfs:comment>
+        <rdfs:label>invoice for</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isConditionOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isConditionOf">
+        <rdfs:domain rdf:resource="http://schema.org/MedicalCondition"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Links a medical condition (chronic disease, genetic disorder, etc.) to the patient who has that condition</rdfs:comment>
+        <rdfs:label>is condition of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isDiagnosisOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isDiagnosisOf">
+        <rdfs:domain rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Links a diagnosed medical condition to the patient who received that diagnosis</rdfs:comment>
+        <rdfs:label>is diagnosis of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isDoctorFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isDoctorFor">
+        <rdfs:domain rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Links a doctor or physician to the patients they are responsible for treating</rdfs:comment>
+        <rdfs:label>is doctor of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isInsuranceOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isInsuranceOf">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/NCIT_C154422"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Links an insurance policy or claim to the patient who is covered by it</rdfs:comment>
+        <rdfs:label>is insurance of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isLocationOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isLocationOf">
+        <rdfs:domain rdf:resource="http://schema.org/MedicalOrganization"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:comment>Inverse of locatedIn. Links a place to the entities that are situated within it</rdfs:comment>
+        <rdfs:label>is location of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isPartOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isPartOf">
+        <rdfs:domain rdf:resource="http://schema.org/Place"/>
+        <rdfs:range rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:comment>Indicates that an entity is a component or member of a larger whole (e.g., a department is part of a hospital, a room is part of a department)</rdfs:comment>
+        <rdfs:label>is part of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isPrescribedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isPrescribedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/biolink/vocab/DrugAvailabilityEnum#prescription"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Links a prescription to the doctor or physician who authorized it</rdfs:comment>
+        <rdfs:label>is prescribed by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isRequiredFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isRequiredFor">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#requiresProcedure"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/MedicalCondition"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment>Links a medical procedure, drug, or device to the condition, diagnosis, or prescription that necessitates it</rdfs:comment>
+        <rdfs:label>is required for</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isTakenBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isTakenBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#takesDrug"/>
+        <rdfs:domain rdf:resource="http://schema.org/Drug"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Links a prescribed drug or medication to the patient who is instructed to take it</rdfs:comment>
+        <rdfs:label>is taken by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isUsedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#isUsedIn">
+        <rdfs:domain rdf:resource="http://schema.org/MedicalDevice"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure"/>
+        <rdfs:comment>Links a medical device, drug, or equipment to the procedure, therapy, or treatment where it is utilized</rdfs:comment>
+        <rdfs:label>is used in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#issues -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#issues">
+        <rdfs:domain rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:range rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:comment>Links an organization (hospital, insurance company) or person to a document they officially produce or release (invoice, prescription, insurance policy)</rdfs:comment>
+        <rdfs:label>issues</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#locatedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#locatedIn">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://schema.org/Place"/>
+        <rdfs:range rdf:resource="http://schema.org/Place"/>
+        <rdfs:comment>Indicates the larger place or container where an entity is physically situated</rdfs:comment>
+        <rdfs:label>located in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#managedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#managedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#manages"/>
+        <rdfs:domain rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:range rdf:resource="http://snomed.info/id/6868009"/>
+        <rdfs:comment>Indicates who manages a hospital or department</rdfs:comment>
+        <rdfs:label>managed by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#manages -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#manages">
+        <rdfs:domain rdf:resource="http://snomed.info/id/6868009"/>
+        <rdfs:range rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:comment>Links an administrator or manager to the hospital, department, or facility they are responsible for overseeing</rdfs:comment>
+        <rdfs:label>manages</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#paidBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#paidBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#pays"/>
+        <rdfs:domain rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Patient"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Guardian"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment>Indicates who made a payment for an invoice</rdfs:comment>
+        <rdfs:label>paid by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#pays -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#pays">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Patient"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Guardian"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:comment>Links a person or organization to an invoice or payment transaction that they are responsible for paying</rdfs:comment>
+        <rdfs:label>pays</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#recordedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#recordedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#records"/>
+        <rdfs:domain rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:range rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:comment>Indicates who recorded a test result or observation</rdfs:comment>
+        <rdfs:label>recorded by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#records -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#records">
+        <rdfs:domain rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:range rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>Indicates who recorded a test result or observation</rdfs:comment>
+        <rdfs:label>records</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#requiresProcedure -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#requiresProcedure">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/MedicalCondition"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure"/>
+        <rdfs:comment>Indicates that a condition or prescription requires a procedure</rdfs:comment>
+        <rdfs:label>requires procedure</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#scheduledFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#scheduledFor">
+        <rdfs:domain rdf:resource="http://schema.org/Schedule"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Room"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000398"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment>Inverse of hasSchedule. Links a schedule to the person or place for whom the schedule is created</rdfs:comment>
+        <rdfs:label>scheduled for</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#supervisedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#supervisedBy">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Physician"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Physician"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment>Indicates the supervisor of a healthcare professional</rdfs:comment>
+        <rdfs:label>supervised by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#supervises -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#supervises">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Physician"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Physician"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment>Indicates the supervisor of a healthcare professional</rdfs:comment>
+        <rdfs:label>supervises</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#takesDrug -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#takesDrug">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://schema.org/Drug"/>
+        <rdfs:comment>Links a patient or prescription to a medication</rdfs:comment>
+        <rdfs:label>takes drug</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#treatedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#treatedBy">
+        <owl:inverseOf rdf:resource="https://w3id.org/biolink/vocab/treats"/>
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Physician"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment>Indicates which doctor treated a patient</rdfs:comment>
+        <rdfs:label>treated by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#worksIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#worksIn">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000398"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:comment>Indicates the department or hospital where a person works</rdfs:comment>
+        <rdfs:label>works in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Documents/refersTo -->
+
+    <owl:ObjectProperty rdf:about="https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Documents/refersTo">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000702"/>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Indicates a reference from one document to another</rdfs:comment>
+        <rdfs:label>refers to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/biolink/vocab/treats -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/biolink/vocab/treats">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Physician"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://schema.org/Patient"/>
+        <rdfs:comment>Links a doctor or physician to a patient or condition they treat</rdfs:comment>
+        <rdfs:label>treats</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.bioontology.org/ontology/MESH/D013038 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.bioontology.org/ontology/MESH/D013038">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Physician"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>specialization of doctor</rdfs:comment>
+        <rdfs:label>specialization</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GSSO_007602 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/GSSO_007602">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Drug"/>
+                    <rdf:Description rdf:about="https://w3id.org/biolink/vocab/DrugAvailabilityEnum#prescription"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The amount of medication to be taken</rdfs:comment>
+        <rdfs:label>dosage</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GSSO_010890 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/GSSO_010890">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://humanbehaviourchange.org/ontology/BCIO_010019"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000398"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>Annual or monthly compensation</rdfs:comment>
+        <rdfs:label>salary</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/accountId -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/accountId">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BankTransfer"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Guardian"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Unique identifier for an account</rdfs:comment>
+        <rdfs:label>account ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/birthDate -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/birthDate">
+        <rdfs:domain rdf:resource="http://schema.org/Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment>The date a person was born</rdfs:comment>
+        <rdfs:label>birth date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/dateCreated -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/dateCreated">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000702"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment>The date a record was created</rdfs:comment>
+        <rdfs:label>date created</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/email -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/email">
+        <rdfs:domain rdf:resource="http://schema.org/Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>An email address</rdfs:comment>
+        <rdfs:label>email</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/familyName -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/familyName">
+        <rdfs:domain rdf:resource="http://schema.org/Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Last name of a person</rdfs:comment>
+        <rdfs:label>family name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/gender -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/gender">
+        <rdfs:domain rdf:resource="http://schema.org/Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Patient&apos;s gender identity</rdfs:comment>
+        <rdfs:label>gender</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/givenName -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/givenName">
+        <rdfs:domain rdf:resource="http://schema.org/Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>First name of a person</rdfs:comment>
+        <rdfs:label>given name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/height -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/height">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>Patient&apos;s height measurement</rdfs:comment>
+        <rdfs:label>height</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/medicalSpecialty -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/medicalSpecialty">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Physician"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>A doctor&apos;s area of medical specialization</rdfs:comment>
+        <rdfs:label>medical specialty</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/numberOfRooms -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/numberOfRooms">
+        <rdfs:domain rdf:resource="http://schema.org/Room"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The total count of rooms in a facility</rdfs:comment>
+        <rdfs:label>number of rooms</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/occupancy -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/occupancy">
+        <rdfs:domain rdf:resource="http://schema.org/Room"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The number of people currently in a room</rdfs:comment>
+        <rdfs:label>occupancy</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/paymentStatus -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/paymentStatus">
+        <rdfs:domain rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#token"/>
+        <rdfs:comment>Current status of a payment (paid, pending, etc.)</rdfs:comment>
+        <rdfs:label>payment status</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/price -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/price">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Payment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>The cost of a service or item</rdfs:comment>
+        <rdfs:label>price</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/startDate -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/startDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment>The date when something begins</rdfs:comment>
+        <rdfs:label>start date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/telephone -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/telephone">
+        <rdfs:domain rdf:resource="http://schema.org/Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>A contact telephone number</rdfs:comment>
+        <rdfs:label>telephone</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/unitText -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/unitText">
+        <rdfs:domain rdf:resource="http://schema.org/Observation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The unit of measurement for a quantity</rdfs:comment>
+        <rdfs:label>unit text</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/weight -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/weight">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>Patient&apos;s body weight</rdfs:comment>
+        <rdfs:label>weight</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#age -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#age">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>A person&apos;s age in years</rdfs:comment>
+        <rdfs:label>age</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#appointmentTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#appointmentTime">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The scheduled time of an appointment</rdfs:comment>
+        <rdfs:label>appointment time</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#bankName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#bankName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BankTransfer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The name of a bank</rdfs:comment>
+        <rdfs:label>bank name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#bedNo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#bedNo">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.bioontology.org/ontology/SNOMEDCT/225746001"/>
+                    <rdf:Description rdf:about="http://schema.org/Room"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The identifier of a specific bed</rdfs:comment>
+        <rdfs:label>bed number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#bloodGroup -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#bloodGroup">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>A patient&apos;s blood type (A, B, AB, O)</rdfs:comment>
+        <rdfs:label>blood group</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#cardHolderName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#cardHolderName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Card"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Name on a payment card</rdfs:comment>
+        <rdfs:label>card holder name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#contactNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#contactNumber">
+        <rdfs:domain rdf:resource="http://schema.org/MedicalOrganization"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>A general contact telephone number</rdfs:comment>
+        <rdfs:label>contact number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#date -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#date">
+        <rdfs:domain rdf:resource="http://schema.org/Schedule"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment>date of schedule</rdfs:comment>
+        <rdfs:label>date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#dischargeDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#dischargeDate">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment>The date a patient was discharged</rdfs:comment>
+        <rdfs:label>discharge date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#doctorID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#doctorID">
+        <rdfs:domain rdf:resource="http://schema.org/Physician"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Unique identifier for a doctor</rdfs:comment>
+        <rdfs:label>doctor ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#emergencyContact -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#emergencyContact">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>contact of patient</rdfs:comment>
+        <rdfs:label>emergency contact</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#endTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#endTime">
+        <rdfs:domain rdf:resource="http://schema.org/Schedule"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment>end time of schedule</rdfs:comment>
+        <rdfs:label>end time</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#experienceYears -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#experienceYears">
+        <rdfs:domain rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:comment>Number of years of professional experience</rdfs:comment>
+        <rdfs:label>experience years</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#floorNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#floorNumber">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Room"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OperationTheatre"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:comment>The floor number where a room or department is located</rdfs:comment>
+        <rdfs:label>floor number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasAccountNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasAccountNumber">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BankTransfer"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Guardian"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Bank account number</rdfs:comment>
+        <rdfs:label>account number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasCoveredAmount -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hasCoveredAmount">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/NCIT_C154422"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>The amount covered by insurance</rdfs:comment>
+        <rdfs:label>covered amount</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hospitalName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#hospitalName">
+        <rdfs:domain rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The name of a hospital</rdfs:comment>
+        <rdfs:label>hospital name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#insuranceNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#insuranceNumber">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/NCIT_C154422"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The policy number of an insurance plan</rdfs:comment>
+        <rdfs:label>insurance numbe</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#insuranceProvider -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#insuranceProvider">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/NCIT_C154422"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The name of the insurance company</rdfs:comment>
+        <rdfs:label>insurance provider</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#invoiceDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#invoiceDate">
+        <rdfs:domain rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment>The date an invoice was issued</rdfs:comment>
+        <rdfs:label>invoice date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#medicineName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#medicineName">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Drug"/>
+                    <rdf:Description rdf:about="https://w3id.org/biolink/vocab/DrugAvailabilityEnum#prescription"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The name of a medication</rdfs:comment>
+        <rdfs:label>medicine name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#mobileNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#mobileNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DigitalWallets"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Mobile/cell phone number</rdfs:comment>
+        <rdfs:label>mobile number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#patientID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#patientID">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Unique identifier for a patient</rdfs:comment>
+        <rdfs:label>patient ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#roomNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#roomNumber">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Room"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OperationTheatre"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The identifier of a room</rdfs:comment>
+        <rdfs:label>room number&quot;</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#shiftTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#shiftTime">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Physician"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000394"/>
+                    <rdf:Description rdf:about="http://semanticscience.org/resource/SIO_000398"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The time period a person works (morning, night, etc.)</rdfs:comment>
+        <rdfs:label>shift time</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#startTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#startTime">
+        <rdfs:domain rdf:resource="http://schema.org/Schedule"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment>start time of schedule</rdfs:comment>
+        <rdfs:label>start time</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#technicalSkill -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#technicalSkill">
+        <rdfs:domain rdf:resource="http://www.ebi.ac.uk/efo/EFO_0009739"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Specialized skills of a technician</rdfs:comment>
+        <rdfs:label>technical skill</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#testDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#testDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TestReport"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment>The date a medical test was performed</rdfs:comment>
+        <rdfs:label>test date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#totalAmount -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#totalAmount">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/PaymentMethod"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Payment"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>The total monetary amount</rdfs:comment>
+        <rdfs:label>total amount</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://schema.org/frequency -->
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/frequency">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://schema.org/Drug"/>
+                    <rdf:Description rdf:about="https://w3id.org/biolink/vocab/DrugAvailabilityEnum#prescription"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>How often a medication should be taken</rdfs:comment>
+        <rdfs:label>frequency</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/biolink/vocab/address -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/biolink/vocab/address">
+        <rdfs:domain rdf:resource="http://schema.org/Patient"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Physical address of a person or organization</rdfs:comment>
+        <rdfs:label>address</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://humanbehaviourchange.org/ontology/BCIO_010019 -->
+
+    <owl:Class rdf:about="http://humanbehaviourchange.org/ontology/BCIO_010019">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <owl:disjointWith rdf:resource="http://schema.org/Physician"/>
+        <rdfs:comment>A professional who dispenses medications and advises on drug use</rdfs:comment>
+        <rdfs:label>Pharmacist</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.bioontology.org/ontology/SNOMEDCT/225746001 -->
+
+    <owl:Class rdf:about="http://purl.bioontology.org/ontology/SNOMEDCT/225746001">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Place"/>
+        <rdfs:comment>A large room in a hospital for patient accommodation</rdfs:comment>
+        <rdfs:label>Ward</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.bioontology.org/ontology/SNOMEDCT/261904005 -->
+
+    <owl:Class rdf:about="http://purl.bioontology.org/ontology/SNOMEDCT/261904005">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Place"/>
+        <rdfs:comment>A facility for conducting medical tests and analysis</rdfs:comment>
+        <rdfs:label>Laboratory</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.bioontology.org/ontology/SNOMEDCT/620931000124102 -->
+
+    <owl:Class rdf:about="http://purl.bioontology.org/ontology/SNOMEDCT/620931000124102">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PatientHistory"/>
+        <rdfs:comment>A record indicating a patient has a weakened immune system</rdfs:comment>
+        <rdfs:label>Immunocompromised History</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C154422 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C154422">
+        <rdfs:comment>A request for payment from an insurance provider</rdfs:comment>
+        <rdfs:label>Insurance Claim</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C41383 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C41383">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:comment>A routine medical examination to assess health status</rdfs:comment>
+        <rdfs:label>Checkup</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OBIB_0000702 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/OBIB_0000702">
+        <rdfs:comment>A collection of a patient&apos;s health information</rdfs:comment>
+        <rdfs:label>Medical Record</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Drug -->
+
+    <owl:Class rdf:about="http://schema.org/Drug">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>A substance used for medical treatment or prevention of disease</rdfs:comment>
+        <rdfs:label>Drug</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Hospital -->
+
+    <owl:Class rdf:about="http://schema.org/Hospital">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalOrganization"/>
+        <rdfs:comment>An institution providing medical and surgical treatment and nursing care for sick or injured people</rdfs:comment>
+        <rdfs:label>Hospital</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Invoice -->
+
+    <owl:Class rdf:about="http://schema.org/Invoice">
+        <rdfs:comment>A bill for goods or services provided</rdfs:comment>
+        <rdfs:label>Invoice</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/MedicalClinic -->
+
+    <owl:Class rdf:about="http://schema.org/MedicalClinic">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalOrganization"/>
+        <rdfs:comment>An outpatient healthcare facility that provides non-emergency medical services</rdfs:comment>
+        <rdfs:label>Medical Clinic</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/MedicalCondition -->
+
+    <owl:Class rdf:about="http://schema.org/MedicalCondition">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>A disease, disorder, or health problem</rdfs:comment>
+        <rdfs:label>Medical Condition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/MedicalDevice -->
+
+    <owl:Class rdf:about="http://schema.org/MedicalDevice">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>An instrument, apparatus, or machine used for medical purposes</rdfs:comment>
+        <rdfs:label>Medical Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/MedicalEntity -->
+
+    <owl:Class rdf:about="http://schema.org/MedicalEntity">
+        <rdfs:comment>Devices and Procedures use in Medical field</rdfs:comment>
+        <rdfs:label>Medical Entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/MedicalOrganization -->
+
+    <owl:Class rdf:about="http://schema.org/MedicalOrganization">
+        <rdfs:comment>An organization that provides medical services, such as hospitals or clinics</rdfs:comment>
+        <rdfs:label>Medical Organization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Observation -->
+
+    <owl:Class rdf:about="http://schema.org/Observation">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>A measured or observed fact about a patient or medical condition</rdfs:comment>
+        <rdfs:label>Observation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Patient -->
+
+    <owl:Class rdf:about="http://schema.org/Patient">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <owl:disjointWith rdf:resource="http://schema.org/Physician"/>
+        <owl:disjointWith rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <owl:disjointWith rdf:resource="http://semanticscience.org/resource/SIO_000398"/>
+        <owl:disjointWith rdf:resource="http://snomed.info/id/30263006"/>
+        <owl:disjointWith rdf:resource="http://www.ebi.ac.uk/efo/EFO_0009739"/>
+        <rdfs:comment>A person who receives medical care or treatment</rdfs:comment>
+        <rdfs:label>Patient</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/PaymentMethod -->
+
+    <owl:Class rdf:about="http://schema.org/PaymentMethod">
+        <rdfs:comment>The means by which a payment is made</rdfs:comment>
+        <rdfs:label>Payment Method</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Person -->
+
+    <owl:Class rdf:about="http://schema.org/Person">
+        <rdfs:comment>An individual human being</rdfs:comment>
+        <rdfs:label>Person</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Pharmacy -->
+
+    <owl:Class rdf:about="http://schema.org/Pharmacy">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Place"/>
+        <rdfs:comment>A facility for dispensing prescription medication</rdfs:comment>
+        <rdfs:label>Pharmacy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Physician -->
+
+    <owl:Class rdf:about="http://schema.org/Physician">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <owl:disjointWith rdf:resource="http://snomed.info/id/6868009"/>
+        <owl:disjointWith rdf:resource="http://www.ebi.ac.uk/efo/EFO_0009739"/>
+        <rdfs:comment>A qualified medical doctor who practices medicine</rdfs:comment>
+        <rdfs:label>Physician</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Place -->
+
+    <owl:Class rdf:about="http://schema.org/Place">
+        <rdfs:comment>A physical location or space</rdfs:comment>
+        <rdfs:label>Place</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Room -->
+
+    <owl:Class rdf:about="http://schema.org/Room">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Place"/>
+        <rdfs:comment>An enclosed space within a building</rdfs:comment>
+        <rdfs:label>Room</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://schema.org/Schedule -->
+
+    <owl:Class rdf:about="http://schema.org/Schedule">
+        <rdfs:comment>A planned timeline of events or activities</rdfs:comment>
+        <rdfs:label>Schedule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://semanticscience.org/resource/SIO_000394 -->
+
+    <owl:Class rdf:about="http://semanticscience.org/resource/SIO_000394">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <owl:disjointWith rdf:resource="http://snomed.info/id/30263006"/>
+        <owl:disjointWith rdf:resource="http://www.ebi.ac.uk/efo/EFO_0009739"/>
+        <rdfs:comment>A medical professional who diagnoses and treats patients</rdfs:comment>
+        <rdfs:label>Doctor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://semanticscience.org/resource/SIO_000398 -->
+
+    <owl:Class rdf:about="http://semanticscience.org/resource/SIO_000398">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <rdfs:comment>A healthcare professional who provides patient care</rdfs:comment>
+        <rdfs:label>Nurse</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://semanticscience.org/resource/SIO_001001 -->
+
+    <owl:Class rdf:about="http://semanticscience.org/resource/SIO_001001">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>Any Disease related to patient</rdfs:comment>
+        <rdfs:label>Medical Diagonosis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://snomed.info/id/30263006 -->
+
+    <owl:Class rdf:about="http://snomed.info/id/30263006">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <rdfs:comment>A person who manages patient check-ins and administrative tasks</rdfs:comment>
+        <rdfs:label>Receptionist</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://snomed.info/id/440545006 -->
+
+    <owl:Class rdf:about="http://snomed.info/id/440545006">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000702"/>
+        <rdfs:comment>A doctor&apos;s order for medication or treatment</rdfs:comment>
+        <rdfs:label>Prescription Record</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://snomed.info/id/6868009 -->
+
+    <owl:Class rdf:about="http://snomed.info/id/6868009">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <rdfs:comment>A person who manages hospital operations and administration</rdfs:comment>
+        <rdfs:label>Administrartor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0009739 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0009739">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <rdfs:comment>A specialist who operates medical equipment or performs tests</rdfs:comment>
+        <rdfs:label>Technician</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AcuteConditions -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AcuteConditions">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalCondition"/>
+        <rdfs:comment>A medical condition that has a sudden onset and short duration</rdfs:comment>
+        <rdfs:label>Acute Condition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Allergy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Allergy">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalCondition"/>
+        <rdfs:comment>An immune system reaction to a normally harmless substance</rdfs:comment>
+        <rdfs:label>Allergy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BankTransfer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BankTransfer">
+        <rdfs:subClassOf rdf:resource="http://schema.org/PaymentMethod"/>
+        <rdfs:comment>Electronic transfer of funds between bank accounts</rdfs:comment>
+        <rdfs:label>Bank Transfer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Card -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Card">
+        <rdfs:subClassOf rdf:resource="http://schema.org/PaymentMethod"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Cash"/>
+        <rdfs:comment>Payment using a credit, debit, or prepaid card</rdfs:comment>
+        <rdfs:label>Card</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Cash -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Cash">
+        <rdfs:subClassOf rdf:resource="http://schema.org/PaymentMethod"/>
+        <rdfs:comment>Physical currency used for payment</rdfs:comment>
+        <rdfs:label>Cash</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ChronicDisease -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ChronicDisease">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalCondition"/>
+        <rdfs:comment>A long-lasting medical condition that persists over time</rdfs:comment>
+        <rdfs:label>Chronic Disease</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Department -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Department">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Hospital"/>
+        <rdfs:comment>A specialized unit within a hospital or medical organization</rdfs:comment>
+        <rdfs:label>Department</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DigitalWallets -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DigitalWallets">
+        <rdfs:subClassOf rdf:resource="http://schema.org/PaymentMethod"/>
+        <rdfs:comment>Electronic payment method using mobile or online wallet</rdfs:comment>
+        <rdfs:label>Digital Wallet</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DoctorSchedule -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DoctorSchedule">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Schedule"/>
+        <rdfs:comment>A doctor&apos;s planned working hours and appointments</rdfs:comment>
+        <rdfs:label>Doctor Schedule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EmergencyAppointment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EmergencyAppointment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:comment>An urgent medical appointment for immediate care</rdfs:comment>
+        <rdfs:label>Emergency Appointment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#GeneticDisorder -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#GeneticDisorder">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalCondition"/>
+        <rdfs:comment>A disease caused by abnormalities in genes or chromosomes</rdfs:comment>
+        <rdfs:label>Genetic Disorder</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#GovernmentHealthInsurance -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#GovernmentHealthInsurance">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C154422"/>
+        <rdfs:comment>Health insurance provided by the government</rdfs:comment>
+        <rdfs:label>Government Health Insurance</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Guardian -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Guardian">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <rdfs:comment>A person legally responsible for a patient (e.g., parent)</rdfs:comment>
+        <rdfs:label>Guardian</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InfectiousDisease -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InfectiousDisease">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalCondition"/>
+        <rdfs:comment>A disease caused by pathogenic microorganismsA disease caused by pathogenic microorganisms</rdfs:comment>
+        <rdfs:label>Infectious Disease</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalCondition"/>
+        <rdfs:comment>Physical damage or harm to the body caused by external force</rdfs:comment>
+        <rdfs:label>Injury</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment">
+        <rdfs:comment>A scheduled interaction between a patient and healthcare provider</rdfs:comment>
+        <rdfs:label>Medical Appointment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>A course of action intended to achieve a medical result</rdfs:comment>
+        <rdfs:label>Medical Procedure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalTherapy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalTherapy">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>A treatment intended to relieve or heal a medical condition</rdfs:comment>
+        <rdfs:label>Medical Therapy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MentalHealthDisorder -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MentalHealthDisorder">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalCondition"/>
+        <rdfs:comment>A condition affecting mood, thinking, or behavior</rdfs:comment>
+        <rdfs:label>Mental Health Disorder</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OperationTheatre -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OperationTheatre">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Place"/>
+        <rdfs:comment>A specialized room for performing surgical procedures</rdfs:comment>
+        <rdfs:label>Operation Theatre</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PaidInvoice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PaidInvoice">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:comment>An invoice that has been fully paid</rdfs:comment>
+        <rdfs:label>Paid Invoice</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PatientHistory -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PatientHistory">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000702"/>
+        <rdfs:comment>A record of a patient&apos;s past medical conditions and treatments</rdfs:comment>
+        <rdfs:label>Patient History</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Payment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Payment">
+        <rdfs:comment>The transfer of money in exchange for goods or services</rdfs:comment>
+        <rdfs:label>Payment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PendingInvoice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PendingInvoice">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Invoice"/>
+        <rdfs:comment>An invoice that has not yet been paid</rdfs:comment>
+        <rdfs:label>Pending Invoice</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PrivateInsurance -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PrivateInsurance">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C154422"/>
+        <rdfs:comment>Health insurance provided by a private company</rdfs:comment>
+        <rdfs:label>Private Insurance</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#RoomSchedule -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#RoomSchedule">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Schedule"/>
+        <rdfs:comment>A schedule showing room availability and assignments</rdfs:comment>
+        <rdfs:label>Room Schedule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#SharedMedicalAppointment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#SharedMedicalAppointment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <rdfs:comment>An appointment where multiple patients are seen together</rdfs:comment>
+        <rdfs:label>Shared Medical Appointment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TestReport -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TestReport">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000702"/>
+        <rdfs:comment>A document reporting results of medical tests</rdfs:comment>
+        <rdfs:label>Test Report</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/biolink/vocab/DrugAvailabilityEnum#prescription -->
+
+    <owl:Class rdf:about="https://w3id.org/biolink/vocab/DrugAvailabilityEnum#prescription">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalEntity"/>
+        <rdfs:comment>A doctor&apos;s order for medication or treatment</rdfs:comment>
+        <rdfs:label>Prescription</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AlbuterolSulfate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AlbuterolSulfate">
+        <rdf:type rdf:resource="http://schema.org/Drug"/>
+        <untitled-ontology-28:medicineName>Albuterol Sulfate</untitled-ontology-28:medicineName>
+        <schemaorg_https:frequency>Daily</schemaorg_https:frequency>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Alpha1AntitrypsinDeficiency -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Alpha1AntitrypsinDeficiency">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#GeneticDisorder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AntiHypertensivePrescriptionRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AntiHypertensivePrescriptionRecord">
+        <rdf:type rdf:resource="http://snomed.info/id/440545006"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AntibioticPrescriptionRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AntibioticPrescriptionRecord">
+        <rdf:type rdf:resource="http://snomed.info/id/440545006"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AnticoagulantPrescriptionRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AnticoagulantPrescriptionRecord">
+        <rdf:type rdf:resource="http://snomed.info/id/440545006"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AntidepresentPrescriptionRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AntidepresentPrescriptionRecord">
+        <rdf:type rdf:resource="http://snomed.info/id/440545006"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AntiviralPrescriptionRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AntiviralPrescriptionRecord">
+        <rdf:type rdf:resource="http://snomed.info/id/440545006"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AnxietyDisorder -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AnxietyDisorder">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MentalHealthDisorder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ApplyPay -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ApplyPay">
+        <untitled-ontology-28:mobileNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">03207978454</untitled-ontology-28:mobileNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BiochemistryLab -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BiochemistryLab"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BipolarDisorder -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BipolarDisorder">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MentalHealthDisorder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BloodPressureMeasurement -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BloodPressureMeasurement"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BloodPressureMonitor -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BloodPressureMonitor"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BlueCrossPrivateInsurance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BlueCrossPrivateInsurance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PrivateInsurance"/>
+        <untitled-ontology-28:hasCoveredAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">45000</untitled-ontology-28:hasCoveredAmount>
+        <untitled-ontology-28:insuranceNumber>BC-TX-8823</untitled-ontology-28:insuranceNumber>
+        <untitled-ontology-28:insuranceProvider>Blue Cross Blue Shield</untitled-ontology-28:insuranceProvider>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BronchoscopicLungReduction -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BronchoscopicLungReduction">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalProcedure"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Bruise -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Bruise">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BurnInjury -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BurnInjury">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#CTScanner -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#CTScanner"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#CedarWing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#CedarWing">
+        <rdf:type rdf:resource="http://purl.bioontology.org/ontology/SNOMEDCT/225746001"/>
+        <untitled-ontology-28:bedNo>12B</untitled-ontology-28:bedNo>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#CedarWingBed12B -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#CedarWingBed12B">
+        <untitled-ontology-28:assignedTo rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#RobertGreen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ClinicalDepression -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ClinicalDepression">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MentalHealthDisorder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ColdStoragePharmacy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ColdStoragePharmacy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Concussion -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Concussion">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#CreditCard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#CreditCard">
+        <untitled-ontology-28:cardHolderName rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">Aima Janhangir</untitled-ontology-28:cardHolderName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Cut -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Cut">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DavidChaseBankTransfer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DavidChaseBankTransfer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BankTransfer"/>
+        <untitled-ontology-28:generatedFor rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaSurgeryInvoicePaid"/>
+        <schemaorg_http:accountId rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">987654321</schemaorg_http:accountId>
+        <untitled-ontology-28:totalAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5700</untitled-ontology-28:totalAmount>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DavidGonzalez -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DavidGonzalez">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Guardian"/>
+        <schemaorg_http:accountId rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">987654321</schemaorg_http:accountId>
+        <schemaorg_http:familyName>Gonzalez</schemaorg_http:familyName>
+        <schemaorg_http:givenName>David</schemaorg_http:givenName>
+        <untitled-ontology-28:contactNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">+15125551234</untitled-ontology-28:contactNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DebitCard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DebitCard">
+        <untitled-ontology-28:cardHolderName rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">Haya Sulaiman</untitled-ontology-28:cardHolderName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Defibrillator -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Defibrillator"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Dexmedetomidine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Dexmedetomidine">
+        <rdf:type rdf:resource="http://schema.org/Drug"/>
+        <obo:GSSO_007602>0.5 mcg/kg</obo:GSSO_007602>
+        <untitled-ontology-28:medicineName>Dexmedetomidine</untitled-ontology-28:medicineName>
+        <schemaorg_https:frequency>Once before procedure</schemaorg_https:frequency>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DiabetesGroupConsultation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DiabetesGroupConsultation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DialysisMachine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DialysisMachine"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ECGMachine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ECGMachine"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EasyPaisa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EasyPaisa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DigitalWallets"/>
+        <untitled-ontology-28:mobileNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">03245646321</untitled-ontology-28:mobileNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ElevatedBloodSugar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ElevatedBloodSugar"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EmergencyPharmacy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EmergencyPharmacy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EmilyWhite -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EmilyWhite">
+        <rdf:type rdf:resource="http://schema.org/Physician"/>
+        <untitled-ontology-28:supervisedBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarter"/>
+        <MESH:D013038>Thoracic Surgery</MESH:D013038>
+        <schemaorg_http:familyName>White</schemaorg_http:familyName>
+        <schemaorg_http:givenName>Emily</schemaorg_http:givenName>
+        <untitled-ontology-28:doctorID>DC7901</untitled-ontology-28:doctorID>
+        <untitled-ontology-28:experienceYears rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</untitled-ontology-28:experienceYears>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EyeInjury -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EyeInjury">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Fracture -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Fracture">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#GlascowComaScale -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#GlascowComaScale"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Glucometer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Glucometer"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#GooglePay -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#GooglePay">
+        <untitled-ontology-28:mobileNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">03217974567</untitled-ontology-28:mobileNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#HeartRateMonitoring -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#HeartRateMonitoring"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#HematologyLab01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#HematologyLab01"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#HypertensionSharedVisit -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#HypertensionSharedVisit"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ImmunocompromisedNote -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ImmunocompromisedNote">
+        <rdf:type rdf:resource="http://purl.bioontology.org/ontology/SNOMEDCT/620931000124102"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InPatientPharmacy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InPatientPharmacy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Incubator -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Incubator"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InsulinPrescriptionRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InsulinPrescriptionRecord">
+        <rdf:type rdf:resource="http://snomed.info/id/440545006"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InternalInjury -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InternalInjury">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InvoiceJune102025 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#InvoiceJune102025">
+        <rdf:type rdf:resource="http://schema.org/Invoice"/>
+        <untitled-ontology-28:invoiceFor rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BronchoscopicLungReduction"/>
+        <untitled-ontology-28:paidBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DavidGonzalez"/>
+        <schemaorg_http:paymentStatus>Settled</schemaorg_http:paymentStatus>
+        <untitled-ontology-28:hasCoveredAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22800</untitled-ontology-28:hasCoveredAmount>
+        <untitled-ontology-28:invoiceDate>2025-06-10</untitled-ontology-28:invoiceDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarter -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarter">
+        <rdf:type rdf:resource="http://semanticscience.org/resource/SIO_000394"/>
+        <untitled-ontology-28:belongsToHospital rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#StDavidsMedicalCenter"/>
+        <untitled-ontology-28:hasPrescription rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PostSurgeryPrescription"/>
+        <untitled-ontology-28:hasSchedule rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarterWeeklySchedule"/>
+        <untitled-ontology-28:supervisedBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#EmilyWhite"/>
+        <untitled-ontology-28:worksIn rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PulmonologyDepartment"/>
+        <vocab:treats rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaGonzalez"/>
+        <MESH:D013038>Pulmonology</MESH:D013038>
+        <obo:GSSO_010890 rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22000</obo:GSSO_010890>
+        <schemaorg_http:email>james.carter@stdavids.org</schemaorg_http:email>
+        <schemaorg_http:familyName>Carter</schemaorg_http:familyName>
+        <schemaorg_http:givenName>James</schemaorg_http:givenName>
+        <schemaorg_http:medicalSpecialty>Pulmonary Medicine</schemaorg_http:medicalSpecialty>
+        <schemaorg_http:telephone rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">+15125559999</schemaorg_http:telephone>
+        <untitled-ontology-28:doctorID>DC7890</untitled-ontology-28:doctorID>
+        <untitled-ontology-28:experienceYears rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18</untitled-ontology-28:experienceYears>
+        <untitled-ontology-28:shiftTime>Night Shift</untitled-ontology-28:shiftTime>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarterWeeklySchedule -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarterWeeklySchedule">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DoctorSchedule"/>
+        <schemaorg_http:startDate>2025-06-01</schemaorg_http:startDate>
+        <untitled-ontology-28:shiftTime>Night Shift</untitled-ontology-28:shiftTime>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JazzCash -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JazzCash">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DigitalWallets"/>
+        <untitled-ontology-28:mobileNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">03024567654</untitled-ontology-28:mobileNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Laceration -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Laceration">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#LevelOfConsciousness -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#LevelOfConsciousness"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#LisaWong -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#LisaWong">
+        <rdf:type rdf:resource="http://www.ebi.ac.uk/efo/EFO_0009739"/>
+        <untitled-ontology-28:technicalSkill>Blood Sample analysis</untitled-ontology-28:technicalSkill>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MRIScanner -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MRIScanner"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaBloodTestReport -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaBloodTestReport">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TestReport"/>
+        <untitled-ontology-28:checkedBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarter"/>
+        <untitled-ontology-28:recordedBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#LisaWong"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaGonzalez -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaGonzalez">
+        <rdf:type rdf:resource="http://schema.org/Patient"/>
+        <untitled-ontology-28:admittedTo rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#CedarWingBed12B"/>
+        <untitled-ontology-28:assignedTo rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#RobertGreen"/>
+        <untitled-ontology-28:dischargedBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarter"/>
+        <untitled-ontology-28:hasAppointment rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaScheduledProcedure"/>
+        <untitled-ontology-28:hasCondition rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Alpha1AntitrypsinDeficiency"/>
+        <untitled-ontology-28:hasCondition rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Type2Diabetes"/>
+        <untitled-ontology-28:hasDiagnosis rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Alpha1AntitrypsinDeficiency"/>
+        <untitled-ontology-28:hasDiagnosis rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Type2Diabetes"/>
+        <untitled-ontology-28:hasInsurance rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BlueCrossPrivateInsurance"/>
+        <untitled-ontology-28:hasMedicalRecord rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaMedicalRecord"/>
+        <untitled-ontology-28:hasPrescription rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PostSurgeryPrescription"/>
+        <untitled-ontology-28:hasTestReport rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaBloodTestReport"/>
+        <untitled-ontology-28:takesDrug rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AlbuterolSulfate"/>
+        <untitled-ontology-28:takesDrug rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Dexmedetomidine"/>
+        <schemaorg_http:birthDate>1972-03-14</schemaorg_http:birthDate>
+        <schemaorg_http:familyName>Gonzalez</schemaorg_http:familyName>
+        <schemaorg_http:gender>Female</schemaorg_http:gender>
+        <schemaorg_http:givenName>Maria</schemaorg_http:givenName>
+        <untitled-ontology-28:age rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">52</untitled-ontology-28:age>
+        <untitled-ontology-28:bloodGroup>A+</untitled-ontology-28:bloodGroup>
+        <untitled-ontology-28:emergencyContact rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">+15125551234</untitled-ontology-28:emergencyContact>
+        <untitled-ontology-28:mobileNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">+15125559876</untitled-ontology-28:mobileNumber>
+        <untitled-ontology-28:patientID>P1001</untitled-ontology-28:patientID>
+        <vocab:address>412 Elm Street, Austin, TX 78701</vocab:address>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaHealthHistory -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaHealthHistory">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PatientHistory"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaMedicalRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaMedicalRecord">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000702"/>
+        <untitled-ontology-28:recordedBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarter"/>
+        <Documents:refersTo rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ImmunocompromisedNote"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaScheduledProcedure -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaScheduledProcedure">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalAppointment"/>
+        <schemaorg_http:location rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#StDavidsMedicalCenter"/>
+        <untitled-ontology-28:assignedRoom rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OperationTheatre2"/>
+        <untitled-ontology-28:checkedBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarter"/>
+        <untitled-ontology-28:conductedBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#JamesCarter"/>
+        <untitled-ontology-28:hasTestReport rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaBloodTestReport"/>
+        <untitled-ontology-28:requiresProcedure rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#BronchoscopicLungReduction"/>
+        <untitled-ontology-28:shiftTime>2025-06-01T09:00:00</untitled-ontology-28:shiftTime>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaSurgeryInvoice -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaSurgeryInvoice">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PendingInvoice"/>
+        <untitled-ontology-28:invoiceFor rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaGonzalez"/>
+        <untitled-ontology-28:paidBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DavidGonzalez"/>
+        <schemaorg_http:paymentStatus>Outstanding</schemaorg_http:paymentStatus>
+        <untitled-ontology-28:invoiceDate>2025-06-10</untitled-ontology-28:invoiceDate>
+        <untitled-ontology-28:totalAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">28500</untitled-ontology-28:totalAmount>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaSurgeryInvoicePaid -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaSurgeryInvoicePaid">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PaidInvoice"/>
+        <schemaorg_http:paymentStatus>setteled</schemaorg_http:paymentStatus>
+        <untitled-ontology-28:invoiceDate>2025-06-10</untitled-ontology-28:invoiceDate>
+        <untitled-ontology-28:totalAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">28500</untitled-ontology-28:totalAmount>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MasterCard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MasterCard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Card"/>
+        <untitled-ontology-28:cardHolderName>Shakira Batool</untitled-ontology-28:cardHolderName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalWeightLossManagementGroup -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MedicalWeightLossManagementGroup"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MentalHealthGroupTherapy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MentalHealthGroupTherapy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MicrobiologyLab -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MicrobiologyLab"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MolecularDiagnosticLab -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MolecularDiagnosticLab"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ObsessiveCompulsiveDisorder -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ObsessiveCompulsiveDisorder">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MentalHealthDisorder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OperationTheatre2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OperationTheatre2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OperationTheatre"/>
+        <untitled-ontology-28:floorNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</untitled-ontology-28:floorNumber>
+        <untitled-ontology-28:roomNumber>OR-402</untitled-ontology-28:roomNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OutPatientPharmacy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#OutPatientPharmacy">
+        <rdfs:label>individuals</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Pacemaker -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Pacemaker"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PainReliefPrescriptionRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PainReliefPrescriptionRecord">
+        <rdf:type rdf:resource="http://snomed.info/id/440545006"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PayPal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PayPal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#DigitalWallets"/>
+        <untitled-ontology-28:mobileNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">03112564889</untitled-ontology-28:mobileNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PhysicalRehabilitationGroup -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PhysicalRehabilitationGroup"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PostSurgeryPrescription -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PostSurgeryPrescription">
+        <rdf:type rdf:resource="https://w3id.org/biolink/vocab/DrugAvailabilityEnum#prescription"/>
+        <untitled-ontology-28:requiresProcedure rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PulmonaryRehabTherapy"/>
+        <untitled-ontology-28:takesDrug rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#AlbuterolSulfate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PostTraumaticStressDisorder -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PostTraumaticStressDisorder">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MentalHealthDisorder"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PulmonaryRehabTherapy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PulmonaryRehabTherapy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PulmonologyDepartment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#PulmonologyDepartment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Department"/>
+        <untitled-ontology-28:belongsToHospital rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#StDavidsMedicalCenter"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#RespiratoryAgentPrescriptionRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#RespiratoryAgentPrescriptionRecord">
+        <rdf:type rdf:resource="http://snomed.info/id/440545006"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#RobertGreen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#RobertGreen">
+        <rdf:type rdf:resource="http://semanticscience.org/resource/SIO_000398"/>
+        <schemaorg_http:familyName>Green</schemaorg_http:familyName>
+        <schemaorg_http:givenName>Robert</schemaorg_http:givenName>
+        <untitled-ontology-28:shiftTime>Night Shift</untitled-ontology-28:shiftTime>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#SarahJenkins -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#SarahJenkins">
+        <rdf:type rdf:resource="http://snomed.info/id/6868009"/>
+        <schemaorg_http:familyName>Jenkins</schemaorg_http:familyName>
+        <schemaorg_http:givenName>Sarah</schemaorg_http:givenName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#SpinalCordInjury -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#SpinalCordInjury">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#StDavidsMedicalCenter -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#StDavidsMedicalCenter">
+        <rdf:type rdf:resource="http://schema.org/Hospital"/>
+        <untitled-ontology-28:generateInvoice rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaSurgeryInvoice"/>
+        <untitled-ontology-28:managedBy rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#SarahJenkins"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Stethoscope -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Stethoscope">
+        <rdf:type rdf:resource="http://schema.org/MedicalDevice"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#SurgeryPaymentTransaction -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#SurgeryPaymentTransaction">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Payment"/>
+        <Documents:refersTo rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#MariaSurgeryInvoicePaid"/>
+        <untitled-ontology-28:totalAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5700</untitled-ontology-28:totalAmount>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Temperature_Monitoring -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Temperature_Monitoring"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TheClinicByDrAsiaBano -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TheClinicByDrAsiaBano"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Thermometer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Thermometer">
+        <rdf:type rdf:resource="http://schema.org/MedicalDevice"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TraumaticBrainInjury -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#TraumaticBrainInjury">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Injury"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Type2Diabetes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Type2Diabetes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#ChronicDisease"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#UltrasoundMachine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#UltrasoundMachine"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Ventilator -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#Ventilator">
+        <rdf:type rdf:resource="http://schema.org/MedicalDevice"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#VisaCard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#VisaCard">
+        <untitled-ontology-28:cardHolderName rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">Ayesha Noor</untitled-ontology-28:cardHolderName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#WeightMeasurements -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#WeightMeasurements"/>
+    
+
+
+    <!-- http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#XrayMachine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/salih/ontologies/2026/3/untitled-ontology-28#XrayMachine"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
